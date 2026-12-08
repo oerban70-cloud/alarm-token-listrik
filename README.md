@@ -6,7 +6,7 @@ sudah terpakai, dan membunyikan buzzer jauh sebelum tokenmu benar-benar
 habis — supaya kamu sempat isi token selagi warung masih buka.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/F01KKMLHjA4
 
 ## Komponen
 
